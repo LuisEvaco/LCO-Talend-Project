@@ -1,5 +1,24 @@
 [ {
   "baseItem" : {
+    "id" : "_1GkycP0kEfGx-o8uIz6msA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_a4hUsP0lEfGx-o8uIz6msA",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_eGfskP0lEfGx-o8uIz6msA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_eGfskP0lEfGx-o8uIz6msA - BPMS_Abnahmen_Abnahmen",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
     "id" : "_7N8MsNILEfGbS7kPSxMumg",
     "version" : "0.1",
     "type" : "job"

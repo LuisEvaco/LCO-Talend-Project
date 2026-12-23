@@ -1,0 +1,29 @@
+{
+  "itemId" : "_eGfskP0lEfGx-o8uIz6msA",
+  "contextList" : [ {
+    "contextName" : "Development",
+    "repoId" : "_a4hUsP0lEfGx-o8uIz6msA",
+    "parameterList" : [ {
+      "id" : "_OPlHEdILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_Password"
+    }, {
+      "id" : "_OPlHEtILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_Server"
+    }, {
+      "id" : "_OPlHE9ILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_Login"
+    }, {
+      "id" : "_OPluINILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_Database"
+    }, {
+      "id" : "_OPluIdILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_AdditionalParams"
+    }, {
+      "id" : "_OPluItILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_Schema"
+    }, {
+      "id" : "_OPluI9ILEfGbS7kPSxMumg",
+      "name" : "connection_DWH_Raw_Port"
+    } ]
+  } ]
+}
